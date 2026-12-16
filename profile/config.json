@@ -1,0 +1,121 @@
+{
+  "username": "MangoLabs16",
+  "headerName": "MANGO",
+  "role": "Founder @ Mango Labs | Embedded Hardware, IoT & Web",
+  "location": "Mumbai & Bengaluru, India",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "left": 0.44,
+    "top": 0.28,
+    "width": 0.56,
+    "height": 0.64
+  },
+  "about": [
+    {
+      "message": "building: embedded hardware, real-time IoT & web @ m4ngo.in",
+      "date": "Today"
+    },
+    {
+      "message": "studying: B.Tech Biomedical Eng. @ MGM University",
+      "date": "2024 - 2028"
+    },
+    {
+      "message": "shipped: NRF Box, Home IoT & Pocket ECG prototypes",
+      "date": "Last month"
+    },
+    {
+      "message": "init: founded Mango Labs Pvt Ltd (M4NGO Team)",
+      "date": "2019"
+    }
+  ],
+  "stack": [
+    { "name": "C", "icon": "c" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "ESP32", "icon": "espressif" },
+    { "name": "Arduino", "icon": "arduino" },
+    { "name": "KiCad", "icon": "kicad" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Cloudflare", "icon": "cloudflare" }
+  ],
+  "projects": [
+    {
+      "name": "NRF BOX",
+      "url": "https://m4ngo.in/#work",
+      "description": "Long-range ESP32 & nRF24 wireless RF transceiver and signal diagnostics module.",
+      "language": "C++",
+      "tags": ["ESP32", "nRF24", "RF Hardware"]
+    },
+    {
+      "name": "HOME IOT",
+      "url": "https://m4ngo.in/#work",
+      "description": "Smart home automation hub with low-latency WebSocket telemetry and control UI.",
+      "language": "JavaScript",
+      "tags": ["IoT", "WebSockets", "Real-Time"]
+    },
+    {
+      "name": "POCKET ECG",
+      "url": "https://m4ngo.in/#work",
+      "description": "Portable AD8232 & ESP32 real-time cardiac waveform monitor with OLED display.",
+      "language": "C",
+      "tags": ["Biomedical", "AD8232", "OLED"]
+    },
+    {
+      "name": "M4NGO.IN",
+      "url": "https://m4ngo.in/",
+      "description": "Mango Labs Pvt Ltd studio showcase for embedded hardware, IoT & web engineering.",
+      "language": "HTML",
+      "tags": ["Studio", "GSAP", "Web"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@m4ngo.in",
+      "url": "https://www.instagram.com/m4ngo.in/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "MangoLabs16",
+      "url": "https://github.com/MangoLabs16",
+      "icon": "github"
+    },
+    {
+      "label": "Website",
+      "handle": "m4ngo.in",
+      "url": "https://m4ngo.in/",
+      "icon": "globe"
+    },
+    {
+      "label": "Email",
+      "handle": "ask@m4ngo.in",
+      "url": "mailto:ask@m4ngo.in",
+      "icon": "mail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FCF8EC",
+      "border": "#EDE0BE",
+      "text": "#1E1606",
+      "secondary": "#786747",
+      "squares": ["#F3EBCE", "#FCE39A", "#F7C234", "#E59400", "#9E5800"]
+    },
+    "dark": {
+      "card": "#12100A",
+      "border": "#2E2716",
+      "text": "#FCF8EC",
+      "secondary": "#ACA084",
+      "squares": ["#221D10", "#5C4008", "#9E6E04", "#F5A600", "#FFD43B"]
+    }
+  }
+}
