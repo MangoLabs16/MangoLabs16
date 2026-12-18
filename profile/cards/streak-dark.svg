@@ -67,8 +67,8 @@
     </g>
     <g class="sq" style="animation-delay:0.3s">
       <text x="440" y="84" font-size="12" fill="#ACA084">CURRENT STREAK</text>
-      <text x="440" y="108" font-size="22" font-weight="700" fill="#FCF8EC">1 days</text>
-      <text x="568" y="106" font-size="12" fill="#ACA084">(Dec 16 - Dec 16)</text>
+      <text x="440" y="108" font-size="22" font-weight="700" fill="#FCF8EC">0 days</text>
+      <text x="568" y="106" font-size="12" fill="#ACA084">(No active streak)</text>
     </g>
     <g class="sq" style="animation-delay:0.45s">
       <text x="860" y="84" font-size="12" fill="#ACA084">LONGEST STREAK</text>
@@ -445,5 +445,6 @@
     <rect class="sq" x="1207.6" y="170.6" width="18.5" height="18.5" rx="3.5" fill="#221D10" style="animation-delay:0.820s"/>
     <rect class="streak-sq" x="1207.6" y="192.9" width="18.5" height="18.5" rx="3.5" fill="#FFD43B" stroke="#FCF8EC" stroke-width="1.2" style="animation-delay:0.900s"/>
     <rect class="sq" x="1207.6" y="215.2" width="18.5" height="18.5" rx="3.5" fill="#221D10" style="animation-delay:0.860s"/>
+    <rect class="sq" x="1207.6" y="237.5" width="18.5" height="18.5" rx="3.5" fill="#221D10" style="animation-delay:0.880s"/>
   
 </svg>
